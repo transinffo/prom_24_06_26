@@ -1,0 +1,444 @@
+/* ==========================================================================
+   Базовые сбросы и глобальные стили
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Кнопки */
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 45px;
+    padding: 0 25px;
+    background-color: #7b04df;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    border: 2px solid #7b04df;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #fff;
+    color: #7b04df;
+}
+
+/* Управление элементами навигации */
+.mobile-only-action {
+    display: none; /* Скрыто на десктопе по умолчанию */
+}
+
+/* ==========================================================================
+   Шапка сайта (Header)
+   ========================================================================== */
+.main-header {
+    height: 100px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-header .logo img {
+    height: 30px;
+}
+
+.header-inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #7b04df;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.2s ease;
+    padding: 10px 0;
+}
+
+.nav-link:hover, 
+.nav-link.active {
+    color: #7b04df;
+}
+
+/* Бургер-меню для мобильных */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.menu-toggle span {
+    height: 3px;
+    width: 100%;
+    background-color: #333;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+/* ==========================================================================
+   Основной контент (Main & Layouts)
+   ========================================================================== */
+.main-content {
+    flex-grow: 1;
+    padding: 40px 0;
+}
+
+.content-white-box {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    min-height: 400px;
+}
+
+.placeholder-box {
+    background: #f9f9f9;
+    border: 2px dashed #bdc3c7;
+    padding: 40px;
+    text-align: center;
+    color: #7f8c8d;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+/* ==========================================================================
+   Подвал сайта (Footer) — Только Flexbox
+   ========================================================================== */
+.main-footer {
+    background-color: #fff;
+    border-top: 1px solid #eef0f5;
+    padding-top: 50px;
+    margin-top: auto;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 40px;
+}
+
+/* 4 колонки распределяются поровну во флекс-контейнере */
+.footer-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+.footer-logo {
+    display: block;
+    height: 30px;
+}
+
+.footer-info .footer-text {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Списки меню подвала */
+.footer-menu .footer-nav-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-nav-list a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    transition: color 0.2s ease;
+    display: inline-block;
+}
+
+.footer-nav-list a:hover {
+    color: #7b04df;
+}
+
+/* Контакты */
+.footer-contacts {
+    align-items: flex-start;
+}
+
+.contact-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+    color: #7b04df;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.social-icon {
+    text-decoration: none;
+    font-size: 20px;
+    transition: transform 0.2s ease;
+}
+
+.social-icon:hover {
+    transform: scale(1.15);
+}
+
+.footer-bottom {
+    border-top: 1px solid #eef0f5;
+    padding: 20px 0;
+    font-size: 14px;
+    color: #777;
+}
+
+/* ==========================================================================
+   Адаптивность (Media Queries)
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .main-header {
+        height: 80px;
+    }
+    
+    /* Flex-порядок элементов для мобильной разметки */
+    .logo {
+        order: 1; /* Логотип прижат к левому краю */
+    }
+    
+    .header-actions {
+        display: none; /* Полностью скрываем десктопный контейнер с кнопкой Вход */
+    }
+
+    .menu-toggle {
+        display: flex;
+        order: 2; /* Иконка бургера встает крайней справа */
+    }
+
+    /* Выпадающая навигация */
+    .main-nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background-color: #fff;
+        box-shadow: -5px 0 15px rgba(0,0,0,0.05);
+        padding: 100px 30px 30px 30px;
+        transition: right 0.3s ease;
+        z-index: 1000;
+        align-items: flex-start;
+    }
+    
+    .main-nav.active {
+        right: 0;
+    }
+    
+    .nav-list {
+        flex-direction: column;
+        gap: 25px;
+        width: 100%;
+    }
+    
+    .nav-link {
+        font-size: 18px;
+        display: block;
+    }
+    
+    /* Отображаем скрытый элемент с кнопкой Вход последним пунктом в списке */
+    .mobile-only-action {
+        display: block;
+        margin-top: 15px;
+    }
+
+    /* Анимация кнопки бургера при активации */
+    .menu-toggle.active span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+}
+
+@media (max-width: 768px) {
+    /* Мобильный вид подвала */
+    .footer-inner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 35px;
+    }
+    .footer-contacts {
+        align-items: center;
+    }
+}
+
+/* ==========================================================================
+   Компонент фильтра Пром Компаний
+   ========================================================================== */
+.filter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+}
+
+.filter-title {
+    font-size: 20px;
+    color: #2c3e50;
+    font-weight: 600;
+    text-align: center;
+}
+
+.filter-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* 3 колонки распределяются поровну */
+.filter-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Отступ между вложенными подкатегориями */
+}
+
+/* Стили полей ввода и селектов */
+.filter-select, 
+.filter-input {
+    width: 100%;
+    height: 45px;
+    padding: 0 15px;
+    background-color: #f8f9fa;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.filter-select:focus, 
+.filter-input:focus {
+    border-color: #7b04df;
+    background-color: #fff;
+}
+
+/* Кнопки управления */
+.filter-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 45px;
+    padding: 0 25px;
+    background-color: #e0e0e0;
+    color: #333;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    border: 2px solid #e0e0e0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #fff;
+    border-color: #333;
+}
+
+/* Адаптивность для планшетов и телефонов */
+@media (max-width: 768px) {
+    .filter-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .filter-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    .filter-actions .btn-primary,
+    .filter-actions .btn-secondary {
+        width: 100%;
+    }
+}

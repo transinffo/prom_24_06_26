@@ -1,0 +1,14 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="360" height="80">
+	<defs>
+		<image  width="68" height="74" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEQAAABKCAMAAAA1xwLwAAAAAXNSR0IB2cksfwAAAZhQTFRFAAAAmV3LPIL2ik+8mF3Kik+8mF3Kik+8ijvNdTPYgiTSdjHXdTPZaEbfhSbVQHz0bEDkW1jtYFHphy7SUmHtRnPyWVntUmDphCrPrH/SUGTuq3Paq2/diTrLiTnLl1vJlVLNhSjTjTnSiy/ZhiXXjjXZkj7Zr3zaijHViSbchy3RkTvZaEfoaEfoiCnYgybSgTLEhke7jFG+bj3gfCvUhTvEk1fFaELchi3RjTTYhCvPzs7Ozs7OakPngyjQVlvrZUjkhyjXSW3vVVvnjTfWhUq3gjy9hkS+k17AgjPFgjPFhS3Pjj7QijbRjzjZjDLXllPOkUTRUmLul0jZ5eXl5eXl5eXltojdqm/cvb29qqqqqKiogynPqampubm5RHTyhDnCY0fcX0/jS2vvgC/EjTPYhifXlUbViSnZdzXhji/e29vbSW7wkTzX29vbjTbVeC3QgyrOk0rR3NzckEbPei7XfinEfirElULbmkvdm1DZnWXMk0TWWVfqYkznhCTVhz7Dhi3RfinEhSbVQ3byfinEhSbVPYD188g/gwAAAIh0Uk5TAAT/CBw4IEArrKzBrFRG/uqjukD/ze2/bxD1ICASMBgkaXizv4BuDoC/gIXo56CwYDww0rVgGLeAQKwgHP/g/+Gg7800DRERBCRgnGCAiEAgS+ZgAwkKKSADGyCsIAv/UJ/D84BAoDff56AQ/54Pv49AJwQwfWBgfmBaJDD07dJU4FQ9+wwJ45X3QlkAAAIISURBVHicY2QgAjAy4pH7C8TEGMLyD7cc828iDWH7g1uO9SfdDOFgZGD8gVuakxFvkEEB3xcwxQtU+QmHEqIN4X/PwMA0fAwRAKp8T6kh+MCoIaOG0MoQIXQzyDBE5BUVXEIVQxhE4ZoZn5NtCBxIMD6l3BAGqScQQ2SBxjA+xKVK4R8DM05JhCGg0krhHi5VyvfRBJSQnc7IeBNhiNoNXIZo3kQT0LiGRRWNDdEGBdZVdFESDdG7gs1pNDZEF1ifnkcSNAI1JZjPY1HOYASu21kZT2EYAgSmJ5EELVCUYAPmx2lmiAXQR0coNQQIrA+DKTtGhsO4dQNlDxJhCK5aGwKAseN0gNaGEAWAhjjvZ2Bw2kOhIa6gVtoOCg3BBKOGYDHEExjW2yk1BIh9thFviPdmSg3xAbp6Aw5DArHKYAGBa7GLgwwJYWRkXE2pIUAQsWqwGBIJbO0wLsNrQiQDE+MivIaAAOdPfGbELsQtR21DEoA+WoBdVSKwhTGHKEOAIHUudlUps3CbQBtD0hlXIHc505d/IsMQEECUDRmMU6Htk4E1JAtYpk/K/8swjQJD8kAVQ2/JXwaWXvINKemC8kHtWHINKe2k1JAyYAnTSqkhVS0I/sAaUg30TgOSIQw1DMz1pBrCgBY7DEQXBTQwpKEOym+G+KOphgxDmquh/DaI7tZK3IYAAPG6rIm1kafTAAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+		tspan { white-space:pre } 
+		.t0 { font-size: 45px;fill: #3c82f6;font-weight: 400;font-family: "Roboto-Regular", "Roboto" } 
+	</style>
+	<use id="logo" href="#img1" x="6" y="3"/>
+	<text id="PromZilla" transform="translate(116,55)">
+		<tspan x="0" y="0" class="t0">P</tspan><tspan  y="0" class="t0">r</tspan><tspan  y="0" class="t0">o</tspan><tspan  y="0" class="t0">m</tspan><tspan  y="0" class="t0">Z</tspan><tspan  y="0" class="t0">i</tspan><tspan  y="0" class="t0">l</tspan><tspan  y="0" class="t0">l</tspan><tspan  y="0" class="t0">a
+</tspan>
+	</text>
+</svg>
