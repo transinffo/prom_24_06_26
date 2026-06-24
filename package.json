@@ -1,0 +1,14 @@
+{
+    "name": "prom-parser-graphql",
+    "version": "1.0.0",
+    "description": "Production grade parser for Prom.ua GraphQL API",
+    "main": "service/app.js",
+    "type": "commonjs",
+    "scripts": {
+        "start": "node service/app.js"
+    },
+    "dependencies": {
+        "mysql2": "^3.11.0",
+        "dotenv": "^16.4.5"
+    }
+}

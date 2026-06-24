@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бизнес аналитика Прома</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="container header-inner">
+        <a href="/" class="logo">
+            <img src="/assets/images/logo.svg" alt="Promzilla" height="40" style="height:40px; width:auto;">
+        </a>
+
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li><a href="/" class="nav-link ${activeLink === 'home' ? 'active' : ''}">Главная</a></li>
+                <li><a href="/tariffs" class="nav-link">Тарифы</a></li>
+                <li><a href="/prom-products" class="nav-link">Пром Товары</a></li>
+                <li><a href="/prom-business" class="nav-link">Пром Бизнес</a></li>
+                <li><a href="/prom-services" class="nav-link">Пром Услуги</a></li>
+                <li><a href="/prom-companies" class="nav-link">Пром Компании</a></li>
+                <li><a href="/faq" class="nav-link">FAQ</a></li>
+                <li><a href="/contacts" class="nav-link">Контакты</a></li>
+                <li class="mobile-only-action"><a href="/login" class="btn-primary" style="width: 100%;">Вход</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions desktop-only-action">
+            <a href="/login" class="btn-primary">Вход</a>
+        </div>
+
+        <button class="menu-toggle" aria-label="Открыть меню" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
